@@ -157,14 +157,14 @@ hobbies:
   </tr>
   <!-- Other -->
   <tr>
+    <th colspan="2" align="left">🏗️ <a href="#infrastructure-projects">INFRA - Infrastructure</a></th>
     <th colspan="2" align="left">🛠️ <a href="#other-projects">O - Other</a></th>
-    <th colspan="2"></th>
   </tr>
   <tr>
+    <td><b>Just INFRA</b></td>
+    <td>Infrastructure (e.g. Database Schema, Identity Server Config)</td>
     <td><b>Just O</b></td>
     <td>Other (e.g. Console App, Exercises, Articles)</td>
-    <td></td>
-    <td></td>
   </tr>
 </table>
 
@@ -235,20 +235,12 @@ If you would like to review a **private project**, feel free to reach out to me.
       </td>
     </tr>
     <tr>
-      <td rowspan="4" align="center">W.BE</td>
+      <td rowspan="3" align="center">W.BE</td>
       <td align="center"><a href="https://github.com/mustafatoktas/W.BE_NobetciEczaneAPI"><img src="./Readme Resources/Repo Icons/Duty Pharmacy API.png" alt="Nöbetçi Eczane API" width="48"/></a></td>
       <td>
         <a href="https://github.com/mustafatoktas/W.BE_NobetciEczaneAPI"><b>Nöbetçi Eczane API</b></a>
         <br>
         <small>An API that provides on-duty pharmacies in Turkey in JSON format</small>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><a href="https://github.com/mustafatoktas/W.BE_RepoVisitorCounterAPI"><img src="./Readme Resources/Repo Icons/Repo Visitor Counter API.png" alt="Repo Visitor Counter API" width="48"/></a></td>
-      <td>
-        <a href="https://github.com/mustafatoktas/W.BE_RepoVisitorCounterAPI"><b>Repo Visitor Counter API</b></a>
-        <br>
-        <small>An API that provides the visit count of a specific repository in PNG format</small>
       </td>
     </tr>
     <tr>
@@ -324,6 +316,27 @@ If you would like to review a **private project**, feel free to reach out to me.
         <a href="https://github.com/mustafatoktas/D_GifCornerRounder"><b>Gif Corner Rounder</b></a>
         <br>
         <small>An application that rounds the corners of GIF files</small>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<!-- Infrastructure Projects -->
+<details>
+  <summary><b>🏗️ Infrastructure</b><a name="infrastructure-projects"></a></summary>
+  <table>
+    <tr>
+      <th align="left">Tag</th>
+      <th align="left">Icon</th>
+      <th align="left">Description</th>
+    </tr>
+    <tr>
+      <td rowspan="1" align="center">INFRA</td>
+      <td align="center"><a href=""><img src="" alt="" width="48"/></a></td>
+      <td>
+        <a href=""><b>Planned</b></a>
+        <br>
+        <small>Planned</small>
       </td>
     </tr>
   </table>
@@ -413,7 +426,7 @@ If you would like to review a **private project**, feel free to reach out to me.
   <img src="./Readme Resources/Playing/Snake.svg" title="Snake" alt="Snake"/>
 </p>
 
-###### Last update of README.md file: 24 September 2026
+###### Last update of README.md file: 4 December 2026
 
 <p align="center">
   <a href="#readme-top"><img src="./Readme Resources/Back to Top.png" alt="Back to Top" height="64"/></a>
