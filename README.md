@@ -138,6 +138,12 @@ hobbies:
     <td></td>
     <td></td>
   </tr>
+  <tr>
+    <td><b>A.G</b></td>
+    <td>Android Mobile Game</td>
+    <td></td>
+    <td></td>
+  </tr>
   <!-- Embedded & Desktop -->
   <tr>
     <th colspan="2" align="left">📟 <a href="#embedded-projects">EMB - Embedded</a></th>
@@ -206,6 +212,15 @@ If you would like to review a **private project**, feel free to reach out to me.
     </tr>
     <tr>
       <td rowspan="1" align="center">A.W</td>
+      <td align="center"><a href=""><img src="" alt="" width="48"/></a></td>
+      <td>
+        <a href=""><b>Planned</b></a>
+        <br>
+        <small>Planned</small>
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="1" align="center">A.G</td>
       <td align="center"><a href=""><img src="" alt="" width="48"/></a></td>
       <td>
         <a href=""><b>Planned</b></a>
@@ -426,7 +441,7 @@ If you would like to review a **private project**, feel free to reach out to me.
   <img src="./Readme Resources/Playing/Snake.svg" title="Snake" alt="Snake"/>
 </p>
 
-###### Last update of README.md file: 4 December 2026
+###### Last update of README.md file: 13 December 2026
 
 <p align="center">
   <a href="#readme-top"><img src="./Readme Resources/Back to Top.png" alt="Back to Top" height="64"/></a>
