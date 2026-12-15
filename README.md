@@ -123,7 +123,7 @@ hobbies:
   <tr>
     <td><b>Just A</b></td>
     <td>Android Mobile App</td>
-    <td><b>W.FS</b></td>
+    <td><b>Just W</b></td>
     <td>Full-stack Web Project</td>
   </tr>
   <tr>
@@ -241,7 +241,7 @@ If you would like to review a **private project**, feel free to reach out to me.
       <th align="left">Description</th>
     </tr>
     <tr>
-      <td rowspan="1" align="center">W.FS</td>
+      <td rowspan="1" align="center">W</td>
       <td align="center"><a href=""><img src="" alt="" width="48"/></a></td>
       <td>
         <a href=""><b>Planned</b></a>
@@ -441,7 +441,7 @@ If you would like to review a **private project**, feel free to reach out to me.
   <img src="./Readme Resources/Playing/Snake.svg" title="Snake" alt="Snake"/>
 </p>
 
-###### Last update of README.md file: 13 December 2026
+###### Last update of README.md file: 15 December 2026
 
 <p align="center">
   <a href="#readme-top"><img src="./Readme Resources/Back to Top.png" alt="Back to Top" height="64"/></a>
