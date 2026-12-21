@@ -135,8 +135,8 @@ hobbies:
   <tr>
     <td><b>A.W</b></td>
     <td>Android Wear App</td>
-    <td></td>
-    <td></td>
+    <td><b>W.EXT</b></td>
+    <td>Browser Extension</td>
   </tr>
   <tr>
     <td><b>A.G</b></td>
@@ -272,6 +272,15 @@ If you would like to review a **private project**, feel free to reach out to me.
         <a href="https://github.com/mustafatoktas/W.BE_NamazVakitleriAPI"><b>Namaz Vakitleri API</b></a>
         <br>
         <small>An API that provides prayer times in JSON format</small>
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="1" align="center">W.EXT</td>
+      <td align="center"><a href=""><img src="" alt="" width="48"/></a></td>
+      <td>
+        <a href=""><b>Planned</b></a>
+        <br>
+        <small>Planned</small>
       </td>
     </tr>
   </table>
@@ -441,7 +450,7 @@ If you would like to review a **private project**, feel free to reach out to me.
   <img src="./Readme Resources/Playing/Snake.svg" title="Snake" alt="Snake"/>
 </p>
 
-###### Last update of README.md file: 15 December 2026
+###### Last update of README.md file: 21 December 2026
 
 <p align="center">
   <a href="#readme-top"><img src="./Readme Resources/Back to Top.png" alt="Back to Top" height="64"/></a>
